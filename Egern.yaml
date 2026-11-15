@@ -80,7 +80,7 @@ policy_groups:
       urls:
         - http://your-service-provider
       hidden: false
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Proxy.png
 
   - auto_test:
       name: 自动优选
@@ -90,7 +90,7 @@ policy_groups:
       interval: 60
       tolerance: 0
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Auto.png
 
   - select:
       name: 谷歌服务
@@ -103,7 +103,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Google_Search.png
 
   - select:
       name: 微软
@@ -116,7 +116,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Microsoft.png
       
   - select:
       name: Telegram
@@ -129,7 +129,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Telegram.png
 
   - select:
       name: AI
@@ -142,7 +142,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/OpenAI.png
 
   - select:
       name: 国外网站
@@ -155,7 +155,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Puzzle.png
 
   - select:
       name: 软媒体
@@ -168,7 +168,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/YouTube.png
 
   - select:
       name: 🇭🇰 香港
@@ -176,7 +176,7 @@ policy_groups:
         - 手动选择
       flatten: true
       filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|HKG|Hong)(\d+)?\b))).*$'
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Hong_Kong.png
 
   - select:
       name: 🇹🇼 台湾
@@ -184,7 +184,7 @@ policy_groups:
         - 手动选择
       flatten: true
       filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|TWN|Tai|Taiwan)(\d+)?\b))).*$'
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/China.png
 
   - select:
       name: 🇯🇵 日本
@@ -192,7 +192,7 @@ policy_groups:
         - 手动选择
       flatten: true
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|JPN|Japan)(\d+)?\b))).*$'
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Japan.png
 
   - select:
       name: 🇰🇷 韩国
@@ -200,7 +200,7 @@ policy_groups:
         - 手动选择
       flatten: true
       filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|KOR|Korea)(\d+)?\b))).*$'
-      icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/South_Korea.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/South_Korea.png
 
   - select:
       name: 🇸🇬 狮城
@@ -208,7 +208,7 @@ policy_groups:
         - 手动选择
       flatten: true
       filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|SGP|Singapore)(\d+)?\b))).*$'
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Singapore.png
 
   - select:
       name: 🇺🇸 美国
@@ -216,7 +216,7 @@ policy_groups:
         - 手动选择
       flatten: true
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b))).*$'
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/United_States.png
   - select:
       name: 兜底分流
       policies:
@@ -228,7 +228,7 @@ policy_groups:
         - 🇰🇷 韩国
         - 🇹🇼 台湾
         - 手动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png
+      icon: https://raw.githubusercontent.com/oceanxux/Rule_configuration/main/Icon/Final.png
 
 rules:
 
