@@ -1,1 +1,0 @@
-auto-test-groups = type=event, event-name=engine-started, script-path=https://.../surge-autotest.js, timeout=60, script-update-interval=86400
