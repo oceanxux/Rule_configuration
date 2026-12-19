@@ -1,0 +1,9 @@
+#!name=自动测速填充
+#!desc=Surge 引擎启动或重载配置后，自动触发自动策略组测速，避免策略面板长时间空白
+#!system=macOS
+
+[Script]
+# 引擎启动完成后自动测速（脚本托管在 GitHub）
+auto-test-groups = type=event, event-name=engine-started, script-path=https://raw.githubusercontent.com/oceanxux/Rule_configuration/refs/heads/main/surge/autotest.js, timeout=60, script-update-interval=86400
+# 配置重载后自动测速
+auto-test-groups-reload = type=event, event-name=profile-reloaded, script-path=https://raw.githubusercontent.com/oceanxux/Rule_configuration/refs/heads/main/surge/autotest.js, timeout=60, script-update-interval=86400
